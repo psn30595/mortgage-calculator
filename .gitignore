@@ -1,0 +1,22 @@
+# Your saved loans (personal financial data) - never commit
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Exports downloaded into the project folder
+*.xlsx
+*.csv
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
